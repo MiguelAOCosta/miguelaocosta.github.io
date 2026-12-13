@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miguel Costa — Índice</title>
+<meta name="description" content="Índice pessoal de Miguel Costa: sites, apps e projetos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23e07b24'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0b0f16; --card:#151e2e; --card2:#1a2538;
+    --line:rgba(255,255,255,.09); --text:#f3f6fb; --muted:#9fb0c3;
+    --orange:#e07b24; --orange2:#ffb26b; --green:#3ecf7a; --blue:#4da3ff; --violet:#a78bfa;
+    --radius:20px; --shadow:0 24px 60px rgba(0,0,0,.45);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(224,123,36,.22), transparent 60%),
+      radial-gradient(800px 500px at -10% 20%, rgba(77,163,255,.14), transparent 60%),
+      var(--bg);
+    color:var(--text); min-height:100vh; line-height:1.6;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+  header{padding:4.5rem 0 2rem;text-align:center}
+  .avatar{
+    width:92px;height:92px;margin:0 auto 1.4rem;border-radius:28px;
+    background:linear-gradient(135deg,var(--orange),#c85a10);
+    display:flex;align-items:center;justify-content:center;
+    font-size:2.6rem;font-weight:800;color:#fff;box-shadow:var(--shadow);
+  }
+  h1{font-size:clamp(2.2rem,5vw,3.4rem);letter-spacing:-.02em;line-height:1.1}
+  h1 span{color:var(--orange2)}
+  .tagline{color:var(--muted);max-width:560px;margin:1rem auto 0;font-size:1.08rem}
+  .stats{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.8rem}
+  .stat{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:.45rem 1.1rem;font-size:.92rem;color:var(--muted)}
+  .stat strong{color:var(--text)}
+  .tabs{
+    display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;
+    margin:2.6rem auto 0;padding:.45rem;max-width:640px;
+    background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;
+  }
+  .tab{
+    border:0;cursor:pointer;background:transparent;color:var(--muted);
+    font:inherit;font-weight:600;font-size:.98rem;
+    padding:.65rem 1.5rem;border-radius:999px;transition:all .25s ease;
+  }
+  .tab:hover{color:var(--text)}
+  .tab[aria-selected="true"]{background:var(--orange);color:#fff;box-shadow:0 10px 24px rgba(224,123,36,.35)}
+  .tab:focus-visible,.card:focus-visible{outline:3px solid rgba(255,178,107,.7);outline-offset:3px}
+  main{padding:2.6rem 0 4rem}
+  .panel{display:none}
+  .panel.active{display:block;animation:fade .35s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .panel-head{margin-bottom:1.6rem}
+  .panel-head h2{font-size:1.7rem;letter-spacing:-.01em}
+  .panel-head p{color:var(--muted);margin-top:.3rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.25rem}
+  .card{
+    display:flex;flex-direction:column;gap:.7rem;
+    background:linear-gradient(160deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.7rem;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+  }
+  a.card:hover{transform:translateY(-5px);border-color:rgba(255,178,107,.45);box-shadow:var(--shadow)}
+  .card-top{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+  .icon{
+    width:52px;height:52px;border-radius:16px;flex:none;
+    display:flex;align-items:center;justify-content:center;font-size:1.5rem;
+    background:rgba(224,123,36,.16);
+  }
+  .icon.blue{background:rgba(77,163,255,.16)} .icon.green{background:rgba(62,207,122,.15)} .icon.violet{background:rgba(167,139,250,.16)}
+  .badge{font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.3rem .7rem;border-radius:999px;white-space:nowrap}
+  .badge.live{background:rgba(62,207,122,.15);color:var(--green)}
+  .badge.app{background:rgba(77,163,255,.15);color:var(--blue)}
+  .badge.wip{background:rgba(255,178,107,.16);color:var(--orange2)}
+  .card h3{font-size:1.25rem}
+  .card p{color:var(--muted);font-size:.98rem;flex:1}
+  .card-link{font-weight:700;color:var(--orange2);display:inline-flex;gap:.45rem;align-items:center}
+  .card-link .arrow{transition:transform .25s ease}
+  a.card:hover .arrow{transform:translateX(4px)}
+  .card-note{font-size:.88rem;color:var(--muted)}
+  footer{border-top:1px solid var(--line);padding:2.2rem 0 3rem;text-align:center;color:var(--muted);font-size:.94rem}
+  footer a{color:var(--orange2);font-weight:600}
+  footer a:hover{text-decoration:underline}
+  @media (max-width:560px){
+    header{padding-top:3rem}
+    .tabs{border-radius:24px}
+    .tab{flex:1;padding:.65rem .5rem;font-size:.92rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="avatar" aria-hidden="true">M</div>
+  <h1>Miguel <span>Costa</span></h1>
+  <p class="tagline">O meu índice pessoal — sites que construí, apps que uso no dia a dia e projetos em curso, tudo num só sítio.</p>
+  <div class="stats">
+    <span class="stat"><strong>3</strong> sites ao vivo</span>
+    <span class="stat"><strong>3</strong> apps pessoais</span>
+    <span class="stat"><strong>1</strong> projeto em validação</span>
+  </div>
+
+  <nav class="tabs" role="tablist" aria-label="Secções do índice">
+    <button class="tab" role="tab" id="tab-sites" aria-controls="panel-sites" aria-selected="true">🌐 Sites</button>
+    <button class="tab" role="tab" id="tab-apps" aria-controls="panel-apps" aria-selected="false" tabindex="-1">📱 Apps pessoais</button>
+    <button class="tab" role="tab" id="tab-projetos" aria-controls="panel-projetos" aria-selected="false" tabindex="-1">🚀 Projetos</button>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <section class="panel active" id="panel-sites" role="tabpanel" aria-labelledby="tab-sites">
+    <div class="panel-head">
+      <h2>Sites</h2>
+      <p>Páginas publicadas e ao vivo no GitHub Pages.</p>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://miguelaocosta.github.io/mecanica-boss/">
+        <div class="card-top"><div class="icon">🔧</div><span class="badge live">Ao vivo</span></div>
+        <h3>Mecânica Boss</h3>
+        <p>Site da oficina Bosch Service em Mogi das Cruzes, com serviços, galeria, contactos e formulário de agendamento ligado ao email.</p>
+        <span class="card-link">Visitar site <span class="arrow">→</span></span>
+      </a>
+      <a class="card" href="https://miguelaocosta.github.io/portefolio/">
+        <div class="card-top"><div class="icon blue">🎨</div><span class="badge live">Ao vivo</span></div>
+        <h3>Portefólio</h3>
+        <p>O meu portefólio de design gráfico e web — projetos selecionados, processo de trabalho e percurso.</p>
+        <span class="card-link">Visitar site <span class="arrow">→</span></span>
+      </a>
+      <a class="card" href="https://miguelaocosta.github.io/madail-website/">
+        <div class="card-top"><div class="icon violet">🎭</div><span class="badge live">Ao vivo</span></div>
+        <h3>Madaíl</h3>
+        <p>Site de produção de eventos e produção técnica em Portugal — gestão de projeto, produção e técnica de espetáculo.</p>
+        <span class="card-link">Visitar site <span class="arrow">→</span></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-apps" role="tabpanel" aria-labelledby="tab-apps" hidden>
+    <div class="panel-head">
+      <h2>Apps pessoais</h2>
+      <p>Ferramentas que uso para organizar o meu dia a dia. Vivem na app Muse, por isso não têm link público.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="card-top"><div class="icon green">⏱️</div><span class="badge app">App Muse</span></div>
+        <h3>Horas Trabalho Extra</h3>
+        <p>Registo das horas do trabalho extra a partir de imagens de escala, com totais por mês e ano, gráficos, sincronização com o calendário e envio do recibo mensal.</p>
+        <span class="card-note">Uso pessoal · sem link público</span>
+      </div>
+      <div class="card">
+        <div class="card-top"><div class="icon green">📈</div><span class="badge app">App Muse</span></div>
+        <h3>Crescimento Financeiro</h3>
+        <p>Plano de crescimento financeiro: orçamento mensal, gastos fixos, fundo de emergência, objetivos de poupança e simulador de juros compostos.</p>
+        <span class="card-note">Uso pessoal · sem link público</span>
+      </div>
+      <div class="card">
+        <div class="card-top"><div class="icon blue">💶</div><span class="badge app">App Muse</span></div>
+        <h3>Trabalho e Rendas Extra</h3>
+        <p>Plano de renda extra relativamente passiva, com opções comparadas, calculadoras e registo de ganhos rumo ao objetivo mensal.</p>
+        <span class="card-note">Uso pessoal · sem link público</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-projetos" role="tabpanel" aria-labelledby="tab-projetos" hidden>
+    <div class="panel-head">
+      <h2>Projetos</h2>
+      <p>Coisas em construção e os sítios onde o código vive.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="card-top"><div class="icon">🏠</div><span class="badge wip">Em validação</span></div>
+        <h3>Kit Anfitrião Alojamento Local</h3>
+        <p>Produto digital PT/EN para anfitriões de alojamento local: guia do hóspede, mensagens prontas e gerador interativo. A validar com anfitriões antes de publicar.</p>
+        <span class="card-note">Ainda não publicado</span>
+      </div>
+      <a class="card" href="https://github.com/MiguelAOCosta">
+        <div class="card-top"><div class="icon blue">🐙</div><span class="badge live">Perfil</span></div>
+        <h3>GitHub — MiguelAOCosta</h3>
+        <p>Os repositórios por trás destes sites e dos próximos projetos.</p>
+        <span class="card-link">Ver perfil <span class="arrow">→</span></span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Feito por <a href="https://github.com/MiguelAOCosta">Miguel Costa</a> · Publicado com GitHub Pages</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+
+  function select(tab, focus) {
+    tabs.forEach(function (t) {
+      var active = t === tab;
+      t.setAttribute("aria-selected", active ? "true" : "false");
+      t.tabIndex = active ? 0 : -1;
+      var panel = document.getElementById(t.getAttribute("aria-controls"));
+      if (panel) {
+        panel.hidden = !active;
+        panel.classList.toggle("active", active);
+      }
+    });
+    if (focus) tab.focus();
+    var name = tab.id.replace("tab-", "");
+    if (window.history && history.replaceState) {
+      history.replaceState(null, "", name === "sites" ? location.pathname : "#" + name);
+    }
+  }
+
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener("click", function () { select(tab, false); });
+    tab.addEventListener("keydown", function (e) {
+      var next = null;
+      if (e.key === "ArrowRight") next = tabs[(i + 1) % tabs.length];
+      if (e.key === "ArrowLeft") next = tabs[(i - 1 + tabs.length) % tabs.length];
+      if (next) { e.preventDefault(); select(next, true); }
+    });
+  });
+
+  var initial = document.getElementById("tab-" + location.hash.replace("#", ""));
+  if (initial) select(initial, false);
+})();
+</script>
+</body>
+</html>
