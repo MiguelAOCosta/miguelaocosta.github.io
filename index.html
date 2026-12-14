@@ -83,6 +83,17 @@
   .card-link .arrow{transition:transform .25s ease}
   a.card:hover .arrow{transform:translateX(4px)}
   .card-note{font-size:.88rem;color:var(--muted)}
+  .card-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+  .btn{
+    flex:1 1 8.5rem;display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+    min-height:48px;padding:.7rem 1rem;border-radius:14px;
+    font-weight:700;font-size:.98rem;text-align:center;transition:all .25s ease;
+  }
+  .btn-primary{background:var(--orange);color:#fff;box-shadow:0 10px 24px rgba(224,123,36,.30)}
+  .btn-primary:hover{background:#c85a10;transform:translateY(-2px)}
+  .btn-ghost{background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--orange2)}
+  .btn-ghost:hover{border-color:rgba(255,178,107,.55);transform:translateY(-2px)}
+  .btn:focus-visible{outline:3px solid rgba(255,178,107,.7);outline-offset:3px}
   footer{border-top:1px solid var(--line);padding:2.2rem 0 3rem;text-align:center;color:var(--muted);font-size:.94rem}
   footer a{color:var(--orange2);font-weight:600}
   footer a:hover{text-decoration:underline}
@@ -105,7 +116,7 @@
   <p class="tagline">O meu índice pessoal — sites que construí, apps que uso no dia a dia e projetos em curso, tudo num só sítio.</p>
   <div class="stats">
     <span class="stat"><strong>3</strong> sites ao vivo</span>
-    <span class="stat"><strong>3</strong> apps pessoais</span>
+    <span class="stat"><strong>4</strong> apps pessoais</span>
     <span class="stat"><strong>1</strong> projeto em validação</span>
   </div>
 
@@ -157,6 +168,15 @@
         <p>App privada partilhada para registar o dinheiro recebido e separá-lo automaticamente entre conta principal, gastos fixos, reserva e obras, sempre em sintonia.</p>
         <span class="card-link">Abrir app <span class="arrow">→</span></span>
       </a>
+      <div class="card">
+        <div class="card-top"><div class="icon violet">✨</div><span class="badge wip">Teste</span></div>
+        <h3>Carol Santos Lashes — Marcações</h3>
+        <p>Página de marcações de pestanas da Carol, com zona de clientes para pedir marcação e área privada de gestão. Versão de teste.</p>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://carol-santos-lashes.miguelangelocosta1996.workers.dev/">Zona de clientes <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="https://carol-santos-lashes.miguelangelocosta1996.workers.dev/admin">Admin <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
       <div class="card">
         <div class="card-top"><div class="icon green">⏱️</div><span class="badge app">App Muse</span></div>
         <h3>Registo de Horas Trabalho Extra</h3>
