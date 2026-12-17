@@ -94,6 +94,13 @@
   .btn-ghost{background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--orange2)}
   .btn-ghost:hover{border-color:rgba(255,178,107,.55);transform:translateY(-2px)}
   .btn:focus-visible{outline:3px solid rgba(255,178,107,.7);outline-offset:3px}
+
+  .subhead{display:flex;align-items:center;gap:1rem;margin:2.4rem 0 1.2rem}
+  .subhead:first-of-type{margin-top:.4rem}
+  .subhead h3{font-size:1.08rem;letter-spacing:.01em;white-space:nowrap;display:flex;align-items:center;gap:.55rem}
+  .subhead .count{font-size:.78rem;font-weight:700;color:var(--muted);background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:999px;padding:.15rem .6rem}
+  .subhead::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+  .subhead-note{color:var(--muted);font-size:.94rem;margin:-.6rem 0 1.2rem}
   footer{border-top:1px solid var(--line);padding:2.2rem 0 3rem;text-align:center;color:var(--muted);font-size:.94rem}
   footer a{color:var(--orange2);font-weight:600}
   footer a:hover{text-decoration:underline}
@@ -161,6 +168,9 @@
       <h2>Apps pessoais</h2>
       <p>Ferramentas que uso para organizar o meu dia a dia.</p>
     </div>
+
+    <div class="subhead"><h3>🌐 Publicadas</h3><span class="count">3</span></div>
+    <p class="subhead-note">Com link próprio — abrem em qualquer telemóvel ou computador.</p>
     <div class="grid">
       <a class="card" href="https://separar-o-dinheiro.miguelangelocosta1996.workers.dev/">
         <div class="card-top"><div class="icon green">🏦</div><span class="badge app">Privada</span></div>
@@ -177,6 +187,17 @@
           <a class="btn btn-ghost" href="https://carol-santos-lashes.miguelangelocosta1996.workers.dev/admin">Admin <span aria-hidden="true">→</span></a>
         </div>
       </div>
+      <a class="card" href="https://pontos-turisticos.miguelangelocosta1996.workers.dev/">
+        <div class="card-top"><div class="icon blue">🗺️</div><span class="badge live">Ao vivo</span></div>
+        <h3>Pontos Turísticos</h3>
+        <p>Para decidir o que visitar quando vou passear: escrevo a localidade ou escolho distrito e concelho no mapa de Portugal e vejo os sítios bonitos, com fotos, mapa de pinos e favoritos.</p>
+        <span class="card-link">Abrir app <span class="arrow">→</span></span>
+      </a>
+    </div>
+
+    <div class="subhead"><h3>📱 No Muse</h3><span class="count">3</span></div>
+    <p class="subhead-note">Uso pessoal, dentro da app Muse — sem link público.</p>
+    <div class="grid">
       <div class="card">
         <div class="card-top"><div class="icon green">⏱️</div><span class="badge app">App Muse</span></div>
         <h3>Registo de Horas Trabalho Extra</h3>
@@ -189,12 +210,6 @@
         <p>Plano de crescimento financeiro: orçamento mensal, gastos fixos, fundo de emergência, objetivos de poupança e simulador de juros compostos.</p>
         <span class="card-note">Uso pessoal · sem link público</span>
       </div>
-      <a class="card" href="https://pontos-turisticos.miguelangelocosta1996.workers.dev/">
-        <div class="card-top"><div class="icon blue">🗺️</div><span class="badge live">Ao vivo</span></div>
-        <h3>Pontos Turísticos</h3>
-        <p>Para decidir o que visitar quando vou passear: escrevo a localidade ou escolho distrito e concelho no mapa de Portugal e vejo os sítios bonitos, com fotos, mapa de pinos e favoritos.</p>
-        <span class="card-link">Abrir app <span class="arrow">→</span></span>
-      </a>
       <div class="card">
         <div class="card-top"><div class="icon violet">🎬</div><span class="badge app">App Muse</span></div>
         <h3>Filmes</h3>
